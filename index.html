@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Desafío de 5 Segundos - ¡Gana $5!</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="background">
+        <div class="content-wrapper">
+            <img src="https://oferta-uploads-prod.s3.us-east-1.amazonaws.com/pictures/others/OfertaSimple%20Assets/OFS_Marca_Blanco_02.png" alt="Logo" class="main-logo">
+            <div class="divider"></div>
+            <h1 class="main-title">¡Juega y Gana <span class="main-price">$5</span>!</h1>
+            <button id="openGameBtn" class="open-game-btn">Comenzar Juego</button>
+        </div>
+    </div>
+
+    <div class="modal" id="gameModal">
+        <div class="modal-content">
+            <div class="container">
+                <div class="modal-title">Desafío de 5 Segundos</div>
+                <div class="instructions">
+                    <p>¡Detén el cronómetro en <span class="highlight-big">5</span> segundos y gana <span class="highlight-price">$5</span>! 🎉</p>
+                </div>
+                <div class="timer-container">
+                    <div class="timer">0.00</div>
+                    <div class="target-time">Objetivo: 5.00s</div>
+                </div>
+                <button id="controlBtn" class="control-btn">Iniciar</button>
+                <button id="closeModalBtn" class="close-modal-btn">×</button>
+            </div>
+            <div class="result-message" id="resultMessage">
+                <span id="resultText"></span>
+                <button id="wildcardBtn" class="wildcard-btn">🐌 Usar Comodín (Tiempo Lento)</button>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
